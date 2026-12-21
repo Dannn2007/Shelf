@@ -1,0 +1,15 @@
+# Build artifacts
+.build/
+*.zip
+*.dmg
+
+# macOS
+.DS_Store
+
+# Generated icon sources (regenerate with Tools/make_icon.py)
+Resources/AppIcon.iconset/
+Resources/AppIcon_1024.png
+
+# Xcode / SPM
+xcuserdata/
+.swiftpm/
